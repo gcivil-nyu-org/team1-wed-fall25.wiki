@@ -13,11 +13,6 @@ Wanderers are more spontaneous and prioritize fun, easy group activities without
 Administrators serve as facilitators and moderators to maintain quality and trust on the platform. They introduce verified data from official sources, monitor user-generated content for accuracy or appropriateness, and enforce policies to keep the community respectful and safe. By shaping the Artinerary ecosystem, they ensure diverse users—from enthusiasts to wanderers—have a reliable experience.
 
 
-
-# Artinerary Feature Documentation  
-
-This document outlines the main user stories and features for **Artinerary**, organized by functionality and user roles.  
-
 ***
 
 ## Registration and Account Management
