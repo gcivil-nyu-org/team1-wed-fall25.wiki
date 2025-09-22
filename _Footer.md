@@ -4,7 +4,9 @@ This document outlines the main user stories and features for **Artinerary**, or
 
 ***
 
-## Registration and Account Management (Chrissy)
+## Registration and Account Management
+
+Users can register for Artinerary with an email address and password. They can sign into the site with the credentials they set. Users can enter and manage profile information.
 
 - As a user, I want to be able to **create an account** using email address and password.  
 - As a user, I want to be able to **sign in** to Artinerary with my account information.  
@@ -14,27 +16,28 @@ This document outlines the main user stories and features for **Artinerary**, or
 
 ***
 
-## Manage & Review Art Locations (Chrissy)
+## Manage & Review Art Locations
+
+Users can favorite art locations they want to remember. Users can add new art locations and manage their information. Users can add and manage reviews of art locations. 
 
 - As a user, I want to be able to **favorite and unfavorite** an art location.  
 - As a user, I want to be able to **see my favorite** art locations.  
 - As a user, I want to be able to **add and edit new art locations**.  
-- As a user, I want to be able to **see a list of art locations** I have created.  
-- As a user, I want to be able to **add, edit, and delete a review** of an art location.  
+- As a user, I want to be able to **add, edit, and delete a review** on an art location.  
 
 ***
 
-## Build & Manage Itineraries (David)
+## Build & Manage Itineraries
 
 - As a user, I want to be able to **create a personal itinerary** using a notes-like feature.  
 - As a user, I want to be able to **create a personal itinerary using GenAI**.  
-- As a user, I want to be able to **save/unsave a specific itinerary**.  
-- As a user, I want to be able to **view the list of itineraries** I have created.  
 - As a user, I want to be able to **manage locations in an itinerary** (add, reorder, delete).  
+- As a user, I want to be able to **save/unsave a specific itinerary**.  
+- As a user, I want to be able to **view the list of itineraries** I have saved.  
 
 ***
 
-## Create, Manage & Share Events (Nived)
+## Create, Manage & Share Events
 
 - As a user, I want to be able to **create events** with a title and description (including stops and details).  
 - As a user, I want to be able to **update** the details of events I have created.  
@@ -44,33 +47,31 @@ This document outlines the main user stories and features for **Artinerary**, or
 - As a user, I want to be able to **view events I have registered to**.  
 - As a user, I want to be able to **deregister from an event** I have registered to.  
 - As a user, I want to be able to **invite other users** by entering usernames or email IDs.  
-- As a user, I want to be able to **star/favorite an event**.  
-- As a user, I want to be able to **view my starred events**.  
-- As a user, I want to be able to **unstar my starred events**.  
-- As a user, I want to be able to **remove users from my events** (discussion needed).  
-- As a user, I want to be able to **share an event using a shareable link** for direct joining.  
+- As a user, I want to be able to **star/unstar an event**.  
+- As a user, I want to be able to **view my starred events**. 
+- As a user, I want to be able to **share an event using a shareable link**.  
 
 ***
 
-## Chat Functionality (David)
+## Chat Functionality
 
 - As a user, I want to **participate in group chats** linked to events to discuss and share information.  
-- As a user, I want to **send and receive real-time messages** within event chats.  
+- As a user, I want to have **private one-on-one chat** functionality with other users. 
+- As a user, I want to **send and receive real-time messages** within chats.  
 - As a user, I want to **report inappropriate messages** to maintain a safe community.  
-- As a user, I want to have **private one-on-one chat** functionality with other users.  
 
 ***
 
-## Reporting Content (Hashmmath)
+## Reporting Content
 
-- As a user, I want to **report inaccurate details about places**.  
-- As a user, I want to **report inappropriate user activity** (group chats, P2P chats, reviews).  
+- As a user, I want to **report places with inaccurate details**.  
+- As a user, I want to **report users with inappropriate activity** in (group chats, P2P chats, reviews).  
 
 ***
 
 ## Administrator Features
 
 - As an administrator, I want to **seed initial venue listings** from authoritative sources (e.g., NYC Open Data).  
-- As an administrator, I want to **review all user reports** (venues, users, content) for quality and integrity.  
+- As an administrator, I want to **review all user reports** (venues and users) for quality and integrity.  
 - As an administrator, I want to **flag user accounts** based on report severity.  
 - As an administrator, I want to **permanently delete content or accounts** posing security, copyright, or safety risks.
