@@ -1,3 +1,19 @@
+# User Personas
+
+## Art Enthusiasts & Explorers
+Art Enthusiasts are users who seek out locations and events centered on specific artists, styles, or designers. They may range from knowledgeable art lovers to curious newcomers who simply want to explore cultural hotspots. They actively engage with content by favoriting locations, reviewing them, and building curated itineraries for deeper, personal enjoyment.
+
+## Aesthetic Photo Cravers
+Photo Cravers include influencers or casual users who look for visually striking spots to match themes, aesthetics, or social media content. These users often focus on how a venue or artwork looks rather than its historical or cultural importance. They benefit most from features like searching curated locations, viewing itineraries, and sharing favorite event spots that enhance their personal or online image.
+
+## Wanderers
+Wanderers are more spontaneous and prioritize fun, easy group activities without necessarily focusing on the art itself. They may look for free or low-cost locations, events that bring friends together, or new local spots to casually explore. Their engagement is often focused on sightseeing, joining public events, and using itineraries for quick activity planning.
+
+## Administrator
+Administrators serve as facilitators and moderators to maintain quality and trust on the platform. They introduce verified data from official sources, monitor user-generated content for accuracy or appropriateness, and enforce policies to keep the community respectful and safe. By shaping the Artinerary ecosystem, they ensure diverse users—from enthusiasts to wanderers—have a reliable experience.
+
+
+
 # Artinerary Feature Documentation  
 
 This document outlines the main user stories and features for **Artinerary**, organized by functionality and user roles.  
