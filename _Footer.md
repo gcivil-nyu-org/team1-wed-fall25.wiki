@@ -29,6 +29,8 @@ Users can favorite art locations they want to remember. Users can add new art lo
 
 ## Build & Manage Itineraries
 
+Itineraries help users plan their art journeys by adding, reordering, or removing specific locations. They can create custom itineraries manually with notes or generate them using AI, and save or unsave itineraries as needed for easy reference.
+
 - As a user, I want to be able to **create a personal itinerary** using a notes-like feature.  
 - As a user, I want to be able to **create a personal itinerary using GenAI**.  
 - As a user, I want to be able to **manage locations in an itinerary** (add, reorder, delete).  
@@ -38,6 +40,8 @@ Users can favorite art locations they want to remember. Users can add new art lo
 ***
 
 ## Create, Manage & Share Events
+
+Users can create events with detailed descriptions, including stops and logistics, and update or delete them as needed. Events can be public or private, shared with others via usernames, email, or a link, while also allowing invites and favorites for quick access.
 
 - As a user, I want to be able to **create events** with a title and description (including stops and details).  
 - As a user, I want to be able to **update** the details of events I have created.  
@@ -55,6 +59,8 @@ Users can favorite art locations they want to remember. Users can add new art lo
 
 ## Chat Functionality
 
+Artinerary includes real-time chat features that allow users to communicate with others through event-specific group chats or private one-on-one conversations. To ensure safety, messages can be reported if inappropriate.
+
 - As a user, I want to **participate in group chats** linked to events to discuss and share information.  
 - As a user, I want to have **private one-on-one chat** functionality with other users. 
 - As a user, I want to **send and receive real-time messages** within chats.  
@@ -64,12 +70,16 @@ Users can favorite art locations they want to remember. Users can add new art lo
 
 ## Reporting Content
 
+Users can play a part in maintaining quality and safety on the platform by reporting inaccurate information about places or inappropriate activity by other users. These reports contribute to keeping Artinerary reliable and safe for everyone.
+
 - As a user, I want to **report places with inaccurate details**.  
 - As a user, I want to **report users with inappropriate activity** in (group chats, P2P chats, reviews).  
 
 ***
 
 ## Administrator Features
+
+Administrators oversee platform quality by curating venue data, monitoring reports, and enforcing community guidelines. They can seed new venue information from trusted sources, flag problematic users, and remove harmful or non-compliant content when necessary.
 
 - As an administrator, I want to **seed initial venue listings** from authoritative sources (e.g., NYC Open Data).  
 - As an administrator, I want to **review all user reports** (venues and users) for quality and integrity.  
