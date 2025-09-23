@@ -32,6 +32,7 @@ Users can register for Artinerary with an email address and password. They can s
 
 Users can favorite art locations they want to remember. Users can add new art locations and manage their information. Users can add and manage reviews of art locations. 
 
+- As a user, I want to be able to **view** the art locations on an interactive map.
 - As a user, I want to be able to **favorite and unfavorite** an art location.  
 - As a user, I want to be able to **see my favorite** art locations.  
 - As a user, I want to be able to **add and edit new art locations**.  
