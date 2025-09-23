@@ -1,7 +1,7 @@
 # User Personas
 
 ## Art Enthusiasts & Explorers
-Art Enthusiasts are users who seek out locations and events centered on specific artists, styles, or designers. They may range from knowledgeable art lovers to curious newcomers who simply want to explore cultural hotspots. They actively engage with content by favoriting locations, reviewing them, and building curated itineraries for deeper, personal enjoyment.
+Art Enthusiasts are users who seek out locations and events centered on specific artists, styles, or designers. They may range from knowledgeable art lovers to curious newcomers who simply want to explore cultural hotspots. They actively engage with content by favoriting locations, reviewing them, and building curated itineraries for deeper, personal enjoyment. They may also create events to build a community of like minded people, either to interact with other art enthusiasts or to share their love of art with others so that they too get drawn towards art.
 
 ## Aesthetic Photo Cravers
 Photo Cravers include influencers or casual users who look for visually striking spots to match themes, aesthetics, or social media content. These users often focus on how a venue or artwork looks rather than its historical or cultural importance. They benefit most from features like searching curated locations, viewing itineraries, and sharing favorite event spots that enhance their personal or online image.
