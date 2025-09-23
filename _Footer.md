@@ -64,8 +64,7 @@ Users can create events with detailed descriptions, including stops and logistic
 - As a user, I want to be able to **deregister from an event** I have registered to.  
 - As a user, I want to be able to **invite other users** by entering usernames or email IDs.  
 - As a user, I want to be able to **star/unstar an event**.  
-- As a user, I want to be able to **view my starred events**. 
-- As a user, I want to be able to **share an event using a shareable link**.  
+- As a user, I want to be able to **view my starred events**.  
 
 ***
 
