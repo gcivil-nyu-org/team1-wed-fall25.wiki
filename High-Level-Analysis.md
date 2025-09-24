@@ -1,8 +1,6 @@
 # ARTINERARY CONTEXT DIAGRAM
 
-![Context diagram](https://github.com/user-attachments/assets/a17d9baa-a6cc-4361-9d1c-05f961a3eb0a)
-
-
+![Context diagram](https://github.com/user-attachments/assets/ea25fa53-a199-40dd-ae2f-a1805fd12c20)
 
 
 # User Personas
@@ -76,7 +74,7 @@ Users can create events with detailed descriptions, including stops and logistic
 
 ***
 
-## Chat Functionality
+## Chat
 
 Artinerary includes real-time chat features that allow users to communicate with others through event-specific group chats or private one-on-one conversations. To ensure safety, messages can be reported if inappropriate.
 
