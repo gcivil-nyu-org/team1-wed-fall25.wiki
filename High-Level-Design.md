@@ -1,5 +1,5 @@
-## Manage and Review Art Locations
-![Manage and Review Art Locations](https://github.com/user-attachments/assets/e40bf89b-a87d-4008-88ff-35ee25af3ad8)
+## Favorite and Unfavorite Art Locations
+![Favorite and Unfavorite Art Locations](https://github.com/user-attachments/assets/e40bf89b-a87d-4008-88ff-35ee25af3ad8)
 
 ## Manage Itineraries
 ![Manage Itineraries](https://github.com/user-attachments/assets/523ce7e4-b3bb-4af5-9359-d0ab5162f646)
