@@ -1,4 +1,4 @@
-## Manage Itineraries
+## Build and Manage Itineraries
 ![Manage Itineraries](https://github.com/user-attachments/assets/523ce7e4-b3bb-4af5-9359-d0ab5162f646)
 
 ## Create, Manage, and Share Events
